@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://ak-snow-veil.pages.dev/">
+<meta name="googlebot" content="noindex,follow">
+<meta name="theme-color" content="#070b14">
+<title>ستارة بيضاء — Eng. Amer Karim</title>
+<meta name="description" content="Snow Veil — a small atmospheric piece by Eng. Amer Karim.">
+<meta property="og:title" content="ستارة بيضاء — Eng. Amer Karim">
+<meta property="og:description" content="Snow Veil">
+<link rel="preload" href="fonts/Amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
+<style>
+:root{--ink:#070b14;--ink2:#131c30;--paper:#eaf1ff;--accent:#a9c8ff;--dim:#93a6c6;--gx:62%;--gy:28%}
+body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0.55;
+  background-image:url(assets/bg.webp);background-size:cover;background-position:center;
+  mix-blend-mode:screen;filter:saturate(.95)}
+.title{animation:rise 1.9s cubic-bezier(.2,.7,.2,1) backwards}
+.sub{animation:rise 2.4s .35s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body data-layout="a" data-len="7">
+<canvas id="c"></canvas>
+<div id="grain"></div>
+<div id="vig"></div>
+<div id="stage">
+  <div class="mark">٠١ / 30</div>
+  <header class="head">
+    <h1 class="title" data-in="0" data-out="0.14">ستارة بيضاء</h1>
+    <p class="sub" data-in="0" data-out="0.14">Snow Veil</p>
+  </header>
+  <div class="lines">
+    <p class="line" data-in="0.060" data-out="0.230" data-shift="22">الثلج مش بيتجمّع هنا. بينزل، ويسيب الشارع زي ما هو.</p>
+    <p class="line" data-in="0.180" data-out="0.350" data-shift="22">وأنا بقالي سنين بحسب بكام ثانية بيدوب.</p>
+    <p class="line" data-in="0.300" data-out="0.470" data-shift="22">أول ما تسكت الدنيا، بسمع خطوتك على السلم.</p>
+    <p class="line" data-in="0.420" data-out="0.590" data-shift="22">بعدها بترجع الأصوات، ويفضل الثلج ينزل لوحده.</p>
+    <p class="line" data-in="0.540" data-out="0.710" data-shift="22">اللي بيتغيّر إن الشباك بقى أبرد سنة عن سنة.</p>
+    <p class="line dim" data-in="0.660" data-shift="22">لو نزلت النهاردة، هسيب الباب مفتوح لحد الصبح.</p>
+  </div>
+  <div class="foot">بشمهندس <span>عامر كريم</span></div>
+  <div class="hint"><i></i><span>مرّر</span></div>
+</div>
+<div id="bar"></div>
+<button id="snd" aria-label="الصوت" title="الصوت"><i></i></button>
+<script src="engine.js"></script>
+<script src="scene.js"></script>
+</body></html>
